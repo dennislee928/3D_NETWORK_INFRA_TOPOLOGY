@@ -40,6 +40,6 @@
     "source-map-js": "^1.2.2",
     "@vitest/mocker": "^4.1.12",
     "fflate": "^0.8.3",
-    "cross-spawn": "^7.1.0"
+    "cross-spawn": "^7.1.1"
   }
 }
